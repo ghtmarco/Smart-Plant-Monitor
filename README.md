@@ -1,5 +1,7 @@
 # 🌿 Smart Plant Monitor IoT
 
+*Note: This project was built as a collaborative group assignment for the **MOBI6070001 - LEC** course at **Binus University**.*
+
 A practical IoT system to keep your plants alive. Built with ESP32 for the hardware, Flutter for the mobile app, and Supabase for real-time data sync. It tracks soil moisture, light, and temperature so you don't have to guess when your plants need water.
 
 <div align="center">
